@@ -1,0 +1,85 @@
+{
+  "slug": "creamy-mexican-style-orzo-crispy-onions",
+  "title": "Creamy Mexican-Style Orzo with Peas, Spinach & Crispy Onions",
+  "image": "images/creamy-mexican-style-orzo-crispy-onions.jpg",
+  "time": "30 min",
+  "servings": 2,
+  "style": "Rich, creamy one-pan orzo in a smoky Mexican-spiced tomato sauce with spinach and peas, topped with crumbled salad cheese and crunchy crispy onions",
+  "tags": [
+    "Comfort Food",
+    "Mexican"
+  ],
+  "categories": [
+    "Dinner",
+    "Pasta"
+  ],
+  "keywords": [
+    "orzo",
+    "creamy orzo",
+    "mexican orzo",
+    "yoghurt orzo",
+    "creme fraiche",
+    "spinach",
+    "peas",
+    "crispy onions",
+    "feta",
+    "hellofresh"
+  ],
+  "description": "Orzo stirred through a garlicky, Mexican-spiced tomato and yoghurt sauce with wilted spinach, peas and melted hard Italian cheese, finished with crumbled Greek-style salad cheese and crispy onions. Uses the HelloFresh 3-person quantities split into 2 big portions.",
+  "ingredients": {
+    "sections": [
+      {
+        "title": null,
+        "items": [
+          { "qty": "270", "unit": "g", "item": "orzo" },
+          { "qty": "3", "unit": "cloves", "item": "garlic", "note": "grated or pressed" },
+          { "qty": "2", "unit": "tsp", "item": "Mexican-style spice mix", "note": "homemade, see below (1 HelloFresh sachet)" },
+          { "qty": "45", "unit": "g", "item": "tomato purée" },
+          { "qty": "25", "unit": "g", "item": "vegetable stock paste", "note": "or 1 stock cube" },
+          { "qty": "1", "unit": "tsp", "item": "sugar" },
+          { "qty": "150", "unit": "ml", "item": "water", "note": "for the sauce" },
+          { "qty": "100", "unit": "g", "item": "baby spinach" },
+          { "qty": "225", "unit": "g", "item": "plain or Greek yoghurt", "note": "or crème fraîche" },
+          { "qty": "180", "unit": "g", "item": "peas", "note": "frozen is fine" },
+          { "qty": "60", "unit": "g", "item": "hard Italian-style cheese", "note": "grated, e.g. parmesan" },
+          { "qty": "75", "unit": "g", "item": "Greek-style salad cheese", "note": "feta, crumbled" },
+          { "qty": "20", "unit": "g", "item": "crispy fried onions", "note": "2 sachets" },
+          { "qty": "", "unit": "", "item": "oil", "note": "for frying and drizzling" },
+          { "qty": "", "unit": "", "item": "salt and pepper", "note": "to taste" }
+        ]
+      },
+      {
+        "title": "Mexican-Style Spice Mix (makes ~3 tbsp)",
+        "items": [
+          { "qty": "1", "unit": "tsp", "item": "chili powder", "note": "add more if you like" },
+          { "qty": "1", "unit": "tsp", "item": "garlic powder" },
+          { "qty": "1", "unit": "tsp", "item": "onion powder", "note": "or 2 tsp crushed dried fried onions" },
+          { "qty": "½", "unit": "tsp", "item": "crushed red pepper flakes" },
+          { "qty": "½", "unit": "tsp", "item": "dried oregano" },
+          { "qty": "2", "unit": "tsp", "item": "paprika" },
+          { "qty": "1½", "unit": "tsp", "item": "ground cumin" },
+          { "qty": "½", "unit": "tsp", "item": "sea salt" },
+          { "qty": "½", "unit": "tsp", "item": "black pepper" },
+          { "qty": "1", "unit": "pinch", "item": "ground cinnamon" },
+          { "qty": "1", "unit": "pinch", "item": "ground cloves" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Make the spice mix:</strong> Stir all the spice mix ingredients together in a small jar. You'll use about 2 tsp for this recipe — store the rest airtight for next time.",
+    "<strong>Cook the orzo:</strong> Bring a large saucepan of water to the boil with ½ tsp salt. Add the orzo, return to the boil and cook until tender, 10 mins. Drain in a sieve, return to the pan, drizzle with oil and stir to stop it sticking together.",
+    "<strong>Prep the garlic:</strong> Meanwhile, peel and grate the garlic (or use a garlic press).",
+    "<strong>Bring on the flavour:</strong> Heat a drizzle of oil in a large frying pan on medium-high heat. Once hot, add the garlic and 2 tsp Mexican-style spice mix and fry until fragrant, 30 secs. Add the tomato purée and fry for 1 min more.",
+    "<strong>Simmer and stir:</strong> Add the veg stock paste, sugar and 150 ml water to the pan. Stir together, bring to the boil and simmer for 1 min. Add the spinach a handful at a time until wilted and piping hot, 1–2 mins.",
+    "<strong>Peas please:</strong> Once the spinach has wilted, stir in the peas and simmer until hot, 1–2 mins. Remove from the heat and let it stop bubbling, then stir in the yoghurt (if using crème fraîche instead, add it before the peas and bring to the boil). Mix in the cooked orzo and grated hard Italian-style cheese until combined and melted. Season with salt and pepper, and add a splash of water if it's a little too thick.",
+    "<strong>Serve:</strong> Share the creamy orzo between bowls, crumble over the Greek-style salad cheese and sprinkle over the crispy onions."
+  ],
+  "tips": [
+    "Yoghurt splits if it boils, so always stir it in off the heat. It makes the sauce lighter and tangier than crème fraîche, with more protein.",
+    "The homemade spice mix already contains salt, so taste before seasoning at the end.",
+    "Add the crispy onions right before eating so they stay crunchy.",
+    "For extra protein, stir through a drained tin of black beans or chickpeas with the peas.",
+    "For 3 lighter portions (the original HelloFresh 3-person size), scale servings to 3 — quantities stay the same."
+  ]
+}
