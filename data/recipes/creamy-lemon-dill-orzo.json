@@ -1,0 +1,70 @@
+{
+  "slug": "creamy-lemon-dill-orzo",
+  "title": "Creamy Lemon & Dill Orzo with Courgette, Peas & Feta",
+  "image": "images/creamy-lemon-dill-orzo.jpg",
+  "time": "25 min",
+  "servings": 2,
+  "style": "Bright, creamy orzo with browned courgette and leek, peas, lots of dill and lemon, finished with crumbled feta",
+  "tags": [
+    "High Protein",
+    "Comfort Food",
+    "To try"
+  ],
+  "categories": [
+    "Dinner",
+    "Pasta",
+    "Mediterranean"
+  ],
+  "keywords": [
+    "lemon orzo",
+    "dill orzo",
+    "creamy orzo",
+    "spanakopita orzo",
+    "courgette",
+    "feta",
+    "hellofresh"
+  ],
+  "description": "Orzo stirred through a crème fraîche sauce with browned courgette and leek, peas, hard cheese and dill, topped with crumbled feta and a squeeze of lemon. A fresh, lemony cousin of the Creamy Mexican-Style Orzo. Based on a HelloFresh recipe.",
+  "nutrition": {
+    "calories": "982 kcal",
+    "protein": "40 g",
+    "carbohydrates": "129 g",
+    "fat": "34 g"
+  },
+  "ingredients": {
+    "sections": [
+      {
+        "title": null,
+        "items": [
+          { "qty": "300", "unit": "g", "item": "orzo" },
+          { "qty": "3", "unit": "cloves", "item": "garlic", "note": "grated" },
+          { "qty": "1.5", "unit": "", "item": "leeks", "note": "halved lengthways and thinly sliced" },
+          { "qty": "1.5", "unit": "", "item": "courgettes", "note": "quartered lengthways, cut into 1 cm pieces" },
+          { "qty": "1", "unit": "bunch", "item": "dill", "note": "roughly chopped, stalks and all" },
+          { "qty": "150", "unit": "g", "item": "crème fraîche", "note": "or Greek yoghurt, stirred in off the heat at the end so it doesn't split" },
+          { "qty": "25", "unit": "g", "item": "vegetable stock paste" },
+          { "qty": "150", "unit": "ml", "item": "water", "note": "for the sauce" },
+          { "qty": "180", "unit": "g", "item": "peas", "note": "frozen is fine" },
+          { "qty": "40", "unit": "g", "item": "hard Italian-style cheese", "note": "grated" },
+          { "qty": "75", "unit": "g", "item": "Greek-style salad cheese (feta)", "note": "crumbled" },
+          { "qty": "1", "unit": "", "item": "lemon", "note": "cut into wedges" },
+          { "qty": "", "unit": "", "item": "oil" },
+          { "qty": "", "unit": "", "item": "salt and pepper", "note": "to taste" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Prep:</strong> Grate the garlic, cut the lemon into wedges, slice the leek, chop the courgette and roughly chop the dill.",
+    "<strong>Brown the veg:</strong> Fry the courgette and leek in a drizzle of oil in a large frying pan on medium-high heat until browned and soft, 6–7 mins. Add the garlic for 1 min more.",
+    "<strong>Cook the orzo:</strong> Meanwhile, boil the orzo in salted water until tender, 10 mins. Drain, return to the pan and stir through a drizzle of oil.",
+    "<strong>Make the sauce:</strong> Stir the crème fraîche, stock paste and 150 ml water into the veg. Bring to the boil, then simmer until slightly thick, 2–3 mins.",
+    "<strong>Combine:</strong> Stir in the peas and hard cheese until melted, then add the orzo and half the dill and mix well.",
+    "<strong>Serve:</strong> Spoon into bowls, crumble over the feta, scatter with the rest of the dill and squeeze over some lemon."
+  ],
+  "tips": [
+    "Be generous with the lemon at the end; it's what makes this one pop.",
+    "Stir in a drained tin of butter beans or chickpeas with the peas for even more protein.",
+    "Uses HelloFresh's 3-person quantities split into 2 big portions; scale servings to 3 for the original size."
+  ]
+}

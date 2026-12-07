@@ -1,0 +1,65 @@
+{
+  "slug": "french-onion-creamy-pasta-smoked-tofu",
+  "title": "French Onion Creamy Pasta with Mushrooms & Smoked Tofu",
+  "image": "images/french-onion-creamy-pasta-smoked-tofu.jpg",
+  "time": "40 min",
+  "servings": 2,
+  "style": "Deeply savoury rigatoni in a sweet caramelised red onion, mushroom and crème fraîche sauce with crispy smoked tofu and parmesan",
+  "tags": [
+    "High Protein",
+    "Comfort Food",
+    "To try"
+  ],
+  "categories": [
+    "Dinner",
+    "Pasta"
+  ],
+  "keywords": [
+    "french onion pasta",
+    "caramelised onion pasta",
+    "creamy mushroom pasta",
+    "smoked tofu",
+    "rigatoni",
+    "hellofresh"
+  ],
+  "description": "Rigatoni in a French onion-style sauce of sticky red onions, browned mushrooms, garlic, crème fraîche and hard cheese, with crispy smoked tofu standing in for the bacon. A veggie take on a HelloFresh recipe.",
+  "ingredients": {
+    "sections": [
+      {
+        "title": null,
+        "items": [
+          { "qty": "270", "unit": "g", "item": "rigatoni" },
+          { "qty": "3", "unit": "", "item": "red onions", "note": "thinly sliced" },
+          { "qty": "3", "unit": "cloves", "item": "garlic", "note": "grated" },
+          { "qty": "225", "unit": "g", "item": "smoked tofu", "note": "cut into 1 cm cubes and patted dry" },
+          { "qty": "1.5", "unit": "tbsp", "item": "cider vinegar" },
+          { "qty": "1.5", "unit": "tsp", "item": "sugar" },
+          { "qty": "250", "unit": "g", "item": "mushrooms", "note": "sliced" },
+          { "qty": "30", "unit": "g", "item": "butter" },
+          { "qty": "1.5", "unit": "tbsp", "item": "plain flour" },
+          { "qty": "300", "unit": "ml", "item": "water", "note": "for the sauce" },
+          { "qty": "15", "unit": "g", "item": "vegetable stock paste", "note": "or 1 stock cube" },
+          { "qty": "1", "unit": "tsp", "item": "soy sauce", "note": "for extra savoury depth" },
+          { "qty": "120", "unit": "g", "item": "crème fraîche", "note": "or Greek yoghurt, stirred in off the heat at the end so it doesn't split" },
+          { "qty": "60", "unit": "g", "item": "hard Italian-style cheese", "note": "grated, split in half" },
+          { "qty": "", "unit": "", "item": "oil" },
+          { "qty": "", "unit": "", "item": "salt and pepper", "note": "to taste" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Crisp the tofu:</strong> Fry the smoked tofu in a drizzle of oil in a large frying pan on medium-high heat until golden and crisp, 6–8 mins. Set aside, keeping the pan.",
+    "<strong>Soften the onions:</strong> Add a little more oil and the red onion, season and fry, stirring now and then, until soft, 5–6 mins. Meanwhile, bring a large pan of salted water to the boil.",
+    "<strong>Sticky onions and mushrooms:</strong> Stir the vinegar and sugar into the onions and cook until evaporated, 1–2 mins. Add the mushrooms and cook until browned, 5–6 mins.",
+    "<strong>Cook the pasta:</strong> Boil the rigatoni until tender, 12 mins. Drain, return to the pan and stir through a drizzle of oil.",
+    "<strong>Make the sauce:</strong> Add the garlic to the mushrooms for 1 min, then the butter and flour, stirring for 1–2 mins. Stir in the 300 ml water, stock paste, soy sauce and crème fraîche and simmer on medium until thick, 4–5 mins.",
+    "<strong>Combine and serve:</strong> Stir in the tofu, pasta and half the cheese, loosening with a splash of water if needed. Season and serve topped with the rest of the cheese."
+  ],
+  "tips": [
+    "Take your time with the onions; the longer they cook, the sweeter and more 'French onion' the sauce tastes.",
+    "A splash of white wine with the vinegar makes it even richer.",
+    "The original uses bacon lardons and chicken stock; smoked tofu and veg stock keep the smoky, savoury flavour.",
+    "Uses HelloFresh's 3-person quantities split into 2 big portions; scale servings to 3 for the original size."
+  ]
+}
