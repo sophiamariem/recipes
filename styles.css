@@ -774,3 +774,19 @@ body > * {
     break-inside: avoid;
   }
 }
+
+/* "To try" ribbon on recipe cards */
+.card-new {
+  position: absolute;
+  top: 0.7rem;
+  left: 0.7rem;
+  z-index: 1;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #fff;
+  background: #d9480f;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}

@@ -1,7 +1,8 @@
 // recipe.ts
 export const APPROVED_TAGS = [
     'Vegan', 'High Protein', 'Gluten-free', 'Dairy-free', 'Spicy',
-    'One-pan', 'Comfort Food', 'Mexican', 'South Indian', 'Summer', 'Sweets'
+    'One-pan', 'Comfort Food', 'Mexican', 'South Indian', 'Summer', 'Sweets',
+    'To try'
 ];
 /** Grams and millilitres only. Converts any imperial quantity in place so an
  *  imported recipe never shows oz or lb. qty is a string in the JSON, so parse it. */

@@ -21,7 +21,8 @@ const APPROVED_TAGS = new Set([
     'Mexican',
     'South Indian',
     'Summer',
-    'Sweets'
+    'Sweets',
+    'To try'
 ]);
 
 const TAG_ALIASES = {

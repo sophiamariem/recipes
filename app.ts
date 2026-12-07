@@ -228,6 +228,8 @@ function timeToMinutes(str: string | undefined): number | null {
 }
 
 const UNDER_30_TAG = 'Under 30 min';
+/** Recipes added to try out; shown with a ribbon until kept or deleted. */
+const TO_TRY_TAG = 'To try';
 
 function getEffectiveTags(recipe: Recipe | { tags: string[], time?: string }): (ApprovedTag | typeof UNDER_30_TAG)[] {
   let tags = Array.isArray(recipe.tags) ? [...recipe.tags] : [];
@@ -268,9 +270,9 @@ function initHome(){
   const allTags = [...new Set(INDEX.flatMap(r => getEffectiveTags(r)))].sort();
   if (recipeCount) recipeCount.textContent = String(INDEX.length);
   if (tagCount) tagCount.textContent = String(allTags.length);
-  const otherTags = allTags.filter(tag => tag !== UNDER_30_TAG && tag !== 'High Protein');
+  const otherTags = allTags.filter(tag => tag !== UNDER_30_TAG && tag !== 'High Protein' && tag !== TO_TRY_TAG);
   const STARRED_LABEL = '★ Starred';
-  const FILTERS = [STARRED_LABEL, UNDER_30_TAG, 'High Protein', ...otherTags];
+  const FILTERS = [STARRED_LABEL, ...(allTags.includes(TO_TRY_TAG) ? [TO_TRY_TAG] : []), UNDER_30_TAG, 'High Protein', ...otherTags];
 
   let SHOW_ALL_TAGS = false;
   function renderFilters(){
@@ -355,6 +357,7 @@ function initHome(){
       card.style.setProperty('--delay', `${i * 60}ms`);
       card.innerHTML = `
         <div class="card-star"><button class="star-btn" title="Star" aria-label="Star recipe" data-starred="${isFav(r.slug)}">${isFav(r.slug) ? '★' : '☆'}</button></div>
+        ${r.tags?.includes(TO_TRY_TAG) ? '<span class="card-new">New · to try</span>' : ''}
         <img class="card-img" src="${r.image}" alt="${escapeHtml(r.title)}"${imagePositionStyle(r)}>
         <div class="card-body">
           <h2 class="card-title">${escapeHtml(r.title)}</h2>
