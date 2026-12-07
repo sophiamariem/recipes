@@ -1,0 +1,80 @@
+{
+  "slug": "soy-chilli-ginger-tofu-sushi-rice",
+  "title": "Soy, Chilli & Ginger Tofu with Sushi Rice & Roasted Tenderstem",
+  "image": "images/soy-chilli-ginger-tofu-sushi-rice.jpg",
+  "time": "30 min",
+  "servings": 2,
+  "style": "Crispy five-spice tofu in a soy, chilli and ginger glaze with seasoned sushi rice, roasted Tenderstem and radishes",
+  "tags": [
+    "Vegan",
+    "High Protein",
+    "Dairy-free",
+    "Spicy",
+    "To try"
+  ],
+  "categories": [
+    "Dinner",
+    "Bowl",
+    "Plant-based",
+    "Japanese"
+  ],
+  "keywords": [
+    "soy ginger tofu",
+    "chilli tofu",
+    "sushi rice",
+    "tenderstem",
+    "roasted radishes",
+    "hellofresh"
+  ],
+  "description": "Crispy tofu glazed in soy, chilli and ginger with roasted Tenderstem broccoli and radishes, served on vinegar-seasoned sushi rice with peanuts and lime. Based on a HelloFresh recipe.",
+  "nutrition": {
+    "calories": "867 kcal",
+    "protein": "46 g",
+    "carbohydrates": "104 g",
+    "fat": "30 g"
+  },
+  "ingredients": {
+    "sections": [
+      {
+        "title": null,
+        "items": [
+          { "qty": "150", "unit": "g", "item": "sushi rice", "note": "rinsed until the water runs clear" },
+          { "qty": "340", "unit": "ml", "item": "boiling water", "note": "for the rice" },
+          { "qty": "1", "unit": "tbsp", "item": "rice vinegar" },
+          { "qty": "450", "unit": "g", "item": "firm tofu", "note": "drained, cut into 2 cm cubes and patted dry" },
+          { "qty": "2", "unit": "tsp", "item": "Chinese five spice" },
+          { "qty": "225", "unit": "g", "item": "Tenderstem broccoli" },
+          { "qty": "150", "unit": "g", "item": "radishes", "note": "halved" },
+          { "qty": "1", "unit": "", "item": "lime", "note": "half juiced, half in wedges" },
+          { "qty": "40", "unit": "g", "item": "salted peanuts", "note": "crushed" },
+          { "qty": "1", "unit": "pinch", "item": "chilli flakes" },
+          { "qty": "", "unit": "", "item": "oil" },
+          { "qty": "", "unit": "", "item": "salt and pepper", "note": "to taste" }
+        ]
+      },
+      {
+        "title": "Soy, Chilli & Ginger Sauce",
+        "items": [
+          { "qty": "3", "unit": "tbsp", "item": "soy sauce" },
+          { "qty": "1", "unit": "tbsp", "item": "fresh ginger", "note": "grated" },
+          { "qty": "1", "unit": "clove", "item": "garlic", "note": "grated" },
+          { "qty": "2", "unit": "tsp", "item": "sugar" },
+          { "qty": "½", "unit": "tsp", "item": "chilli flakes" },
+          { "qty": "100", "unit": "ml", "item": "water" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Prep:</strong> Heat the oven to 220°C (200°C fan). Halve any thick broccoli stems. Halve the radishes. Juice half the lime and cut the rest into wedges. Mix the sauce ingredients in a jug.",
+    "<strong>Cook the rice:</strong> Bring 340 ml water to the boil in a pan, stir in the rinsed sushi rice, cover and cook on low for 15 mins. Take off the heat and leave covered. When done, stir in the rice vinegar and ¼ tsp salt.",
+    "<strong>Roast the veg:</strong> Put the radishes and broccoli on a tray, drizzle with oil, season and roast on the top shelf until tender, 10–12 mins.",
+    "<strong>Fry the tofu:</strong> Fry the tofu in a drizzle of oil in a large non-stick pan on medium-high heat, turning often, until crisp, 8–10 mins. In the last minute, toss in the five spice and season.",
+    "<strong>Glaze:</strong> Pour the sauce over the tofu, add the roasted broccoli and bubble for 1–2 mins until glossy. Take off the heat and stir in the lime juice.",
+    "<strong>Serve:</strong> Spoon the sushi rice into bowls and sprinkle with chilli flakes. Add the tofu and broccoli, the radishes on the side, then scatter over the peanuts and add a lime wedge."
+  ],
+  "tips": [
+    "The original uses a soy and ginger paste sachet; the sauce section replaces it.",
+    "Quantities are 1.5× HelloFresh's 2-person version. Cook 200 g rice if you want an even bigger bowl."
+  ]
+}

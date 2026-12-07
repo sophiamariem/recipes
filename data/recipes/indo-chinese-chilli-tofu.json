@@ -1,0 +1,76 @@
+{
+  "slug": "indo-chinese-chilli-tofu",
+  "title": "Indo-Chinese Chilli Tofu with Stir-Fried Peppers & Rice",
+  "image": "images/indo-chinese-chilli-tofu.jpg",
+  "time": "30 min",
+  "servings": 2,
+  "style": "Crispy five-spice tofu and charred peppers tossed in a sticky, sweet-hot ketchup, soy and sriracha sauce over basmati",
+  "tags": [
+    "High Protein",
+    "Spicy",
+    "Dairy-free",
+    "To try"
+  ],
+  "categories": [
+    "Dinner",
+    "Stir-fry",
+    "Plant-based",
+    "Indo-Chinese"
+  ],
+  "keywords": [
+    "chilli tofu",
+    "indo chinese",
+    "five spice tofu",
+    "sticky tofu",
+    "sriracha",
+    "hellofresh"
+  ],
+  "description": "Cornflour-crisped tofu with charred pepper and onion in a sticky soy, honey, sriracha and ketchup sauce, served on basmati rice with crushed peanuts. Based on a HelloFresh recipe.",
+  "nutrition": {
+    "calories": "1155 kcal",
+    "protein": "46 g",
+    "carbohydrates": "160 g",
+    "fat": "38 g"
+  },
+  "ingredients": {
+    "sections": [
+      {
+        "title": null,
+        "items": [
+          { "qty": "225", "unit": "g", "item": "basmati rice" },
+          { "qty": "450", "unit": "ml", "item": "water", "note": "for the rice" },
+          { "qty": "420", "unit": "g", "item": "firm tofu", "note": "drained, cut into 2 cm cubes and patted dry" },
+          { "qty": "30", "unit": "g", "item": "cornflour" },
+          { "qty": "2", "unit": "tsp", "item": "Chinese five spice", "note": "split in half" },
+          { "qty": "3", "unit": "tbsp", "item": "oil", "note": "for frying the tofu" },
+          { "qty": "2", "unit": "", "item": "bell peppers", "note": "cut into 2 cm chunks" },
+          { "qty": "1", "unit": "", "item": "onion", "note": "cut into 2 cm chunks" },
+          { "qty": "3", "unit": "cloves", "item": "garlic", "note": "grated" },
+          { "qty": "40", "unit": "g", "item": "salted peanuts", "note": "crushed" }
+        ]
+      },
+      {
+        "title": "Sticky Sauce",
+        "items": [
+          { "qty": "50", "unit": "ml", "item": "soy sauce" },
+          { "qty": "45", "unit": "g", "item": "honey", "note": "or maple syrup to make it vegan" },
+          { "qty": "30", "unit": "g", "item": "sriracha" },
+          { "qty": "6", "unit": "tbsp", "item": "tomato ketchup" },
+          { "qty": "150", "unit": "ml", "item": "water" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Cook the rice:</strong> Put the rice, 450 ml water and ¼ tsp salt in a pan with a tight lid. Bring to the boil, cover, turn down to medium and cook for 10 mins, then leave off the heat, covered, for 10 mins more.",
+    "<strong>Coat the tofu:</strong> Mix the cornflour with half the five spice and some pepper. Toss the tofu in it until evenly coated.",
+    "<strong>Fry the tofu:</strong> Heat 3 tbsp oil in a large pan on high heat. Fry the tofu, turning often, until crisp, 8–10 mins. Move to kitchen paper and wipe out the pan.",
+    "<strong>Char the veg and mix the sauce:</strong> Add a drizzle of oil to the pan on medium-high heat and stir-fry the pepper and onion until golden and charred at the edges, 5–7 mins. Meanwhile, whisk the soy sauce, garlic, honey, sriracha, ketchup, 150 ml water and the remaining five spice.",
+    "<strong>Get sticky:</strong> Return the tofu to the pan, pour in the sauce and simmer until thick and glossy, 2–3 mins. Add a splash of water if it gets too thick.",
+    "<strong>Serve:</strong> Fluff the rice, top with the tofu and veg, spoon over the sauce and sprinkle with peanuts."
+  ],
+  "tips": [
+    "Swap the honey for maple syrup to make it vegan.",
+    "Uses HelloFresh's 3-person quantities split into 2 big portions; scale servings to 3 for the original size."
+  ]
+}

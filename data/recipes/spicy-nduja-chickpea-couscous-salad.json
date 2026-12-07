@@ -1,0 +1,89 @@
+{
+  "slug": "spicy-nduja-chickpea-couscous-salad",
+  "title": "Spicy Roasted Veg, Chickpea & Couscous Salad with 'Nduja Yoghurt",
+  "image": "images/spicy-nduja-chickpea-couscous-salad.jpg",
+  "time": "30 min",
+  "servings": 2,
+  "style": "Warm, hearty salad of roasted courgette, tomatoes, red onion and crispy chickpeas with fiery 'nduja couscous, mint and spicy yoghurt",
+  "tags": [
+    "High Protein",
+    "Spicy",
+    "To try"
+  ],
+  "categories": [
+    "Dinner",
+    "Lunch",
+    "Salad",
+    "Mediterranean"
+  ],
+  "keywords": [
+    "nduja couscous",
+    "chickpea salad",
+    "roasted veg couscous",
+    "vegan nduja",
+    "spicy yoghurt",
+    "hellofresh"
+  ],
+  "description": "Roasted courgette, tomatoes, red onion and chickpeas tossed with spicy vegan 'nduja couscous, lemon dressing and mint, then drizzled with 'nduja yoghurt. Based on a HelloFresh recipe.",
+  "nutrition": {
+    "calories": "1068 kcal",
+    "protein": "44 g",
+    "carbohydrates": "128 g",
+    "fat": "31 g"
+  },
+  "ingredients": {
+    "sections": [
+      {
+        "title": "Roasted Veg",
+        "items": [
+          { "qty": "1.5", "unit": "", "item": "courgettes", "note": "sliced into 1 cm rounds" },
+          { "qty": "190", "unit": "g", "item": "baby plum tomatoes", "note": "halved" },
+          { "qty": "1.5", "unit": "", "item": "red onions", "note": "cut into wedges" },
+          { "qty": "1½", "unit": "tins", "item": "chickpeas (400 g)", "note": "drained, rinsed and dried well" },
+          { "qty": "1.5", "unit": "tsp", "item": "dried mixed herbs" }
+        ]
+      },
+      {
+        "title": "'Nduja Couscous",
+        "items": [
+          { "qty": "3", "unit": "cloves", "item": "garlic", "note": "grated" },
+          { "qty": "30", "unit": "g", "item": "vegan 'nduja", "note": "half of the total; or 1 tbsp harissa" },
+          { "qty": "180", "unit": "g", "item": "couscous" },
+          { "qty": "22", "unit": "g", "item": "vegetable stock paste" },
+          { "qty": "300", "unit": "ml", "item": "boiling water" }
+        ]
+      },
+      {
+        "title": "Dressing & Yoghurt",
+        "items": [
+          { "qty": "1.5", "unit": "", "item": "lemons" },
+          { "qty": "1.5", "unit": "tsp", "item": "sugar" },
+          { "qty": "1.5", "unit": "tbsp", "item": "olive oil" },
+          { "qty": "150", "unit": "g", "item": "Greek-style yoghurt" },
+          { "qty": "30", "unit": "g", "item": "vegan 'nduja", "note": "the other half" },
+          { "qty": "1", "unit": "bunch", "item": "mint", "note": "leaves chopped" }
+        ]
+      },
+      {
+        "title": null,
+        "items": [
+          { "qty": "", "unit": "", "item": "oil" },
+          { "qty": "", "unit": "", "item": "salt and pepper", "note": "to taste" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Roast:</strong> Heat the oven to 220°C (200°C fan). Spread the chickpeas, courgette, onion and tomatoes on a large tray, drizzle with oil, sprinkle with the herbs, season and toss. Roast on the top shelf until browned, 18–20 mins, turning halfway.",
+    "<strong>Make the couscous:</strong> Fry the garlic and half the 'nduja in a little oil in a lidded pan on medium heat for 30 secs. Stir in the couscous for 30 secs, then the stock paste and 300 ml boiling water. Bring to the boil, take off the heat, cover and leave for 8–10 mins.",
+    "<strong>Dressing and yoghurt:</strong> In a large bowl, mix a good squeeze of lemon with the sugar and olive oil and season. In a small bowl, mix the yoghurt with the remaining 'nduja (use less for milder).",
+    "<strong>Toss:</strong> Add the couscous, roasted veg, chickpeas and half the mint to the dressing and toss.",
+    "<strong>Serve:</strong> Pile into bowls, drizzle over the 'nduja yoghurt, scatter with the rest of the mint and serve with lemon wedges."
+  ],
+  "tips": [
+    "HelloFresh rates this one very hot; start with half the 'nduja in the yoghurt.",
+    "Dry the chickpeas well so they crisp up in the oven.",
+    "Use soy or coconut yoghurt to make it vegan.",
+    "Uses HelloFresh's 3-person quantities split into 2 big portions; scale servings to 3 for the original size."
+  ]
+}

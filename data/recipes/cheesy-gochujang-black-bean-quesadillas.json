@@ -1,0 +1,83 @@
+{
+  "slug": "cheesy-gochujang-black-bean-quesadillas",
+  "title": "Cheesy Gochujang Black Bean Quesadillas",
+  "image": "images/cheesy-gochujang-black-bean-quesadillas.jpg",
+  "time": "25 min",
+  "servings": 2,
+  "style": "Korean–Mexican mash-up: sticky gochujang black beans and melted Cheddar baked in crisp tortillas, with a quick tomato salad",
+  "tags": [
+    "High Protein",
+    "Spicy",
+    "Comfort Food",
+    "Mexican",
+    "To try"
+  ],
+  "categories": [
+    "Dinner",
+    "Lunch",
+    "Korean",
+    "Mexican"
+  ],
+  "keywords": [
+    "gochujang quesadillas",
+    "black bean quesadilla",
+    "korean mexican",
+    "cheddar",
+    "hellofresh"
+  ],
+  "description": "Black beans simmered in a sweet-spicy gochujang and tomato sauce, folded into tortillas with Cheddar and baked until golden, with a tangy tomato and baby leaf salad. Based on a HelloFresh recipe.",
+  "nutrition": {
+    "calories": "1228 kcal",
+    "protein": "47 g",
+    "carbohydrates": "124 g",
+    "fat": "57 g"
+  },
+  "ingredients": {
+    "sections": [
+      {
+        "title": "Quesadillas",
+        "items": [
+          { "qty": "3", "unit": "cloves", "item": "garlic", "note": "grated" },
+          { "qty": "1½", "unit": "tins", "item": "black beans (400 g)", "note": "drained and rinsed" },
+          { "qty": "45", "unit": "g", "item": "tomato purée" },
+          { "qty": "80", "unit": "g", "item": "gochujang paste" },
+          { "qty": "1.5", "unit": "tbsp", "item": "honey" },
+          { "qty": "15", "unit": "g", "item": "vegetable stock paste" },
+          { "qty": "150", "unit": "ml", "item": "water" },
+          { "qty": "150", "unit": "g", "item": "mature Cheddar", "note": "grated" },
+          { "qty": "12", "unit": "", "item": "small tortillas" }
+        ]
+      },
+      {
+        "title": "Salad",
+        "items": [
+          { "qty": "2", "unit": "", "item": "tomatoes", "note": "cut into 1 cm chunks" },
+          { "qty": "1.5", "unit": "tbsp", "item": "cider vinegar" },
+          { "qty": "1", "unit": "tsp", "item": "sugar" },
+          { "qty": "1.5", "unit": "tbsp", "item": "olive oil" },
+          { "qty": "75", "unit": "g", "item": "baby leaf salad" }
+        ]
+      },
+      {
+        "title": null,
+        "items": [
+          { "qty": "3", "unit": "tbsp", "item": "mayonnaise", "note": "for dipping" },
+          { "qty": "", "unit": "", "item": "oil" },
+          { "qty": "", "unit": "", "item": "salt and pepper", "note": "to taste" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Prep:</strong> Heat the oven to 240°C (220°C fan). Grate the garlic and drain the black beans.",
+    "<strong>Make the filling:</strong> Fry the garlic, tomato purée and gochujang in a drizzle of oil on medium-high heat for 1 min. Stir in the beans, honey, stock paste and 150 ml water and simmer until slightly thick, 2–3 mins. Season.",
+    "<strong>Assemble:</strong> Lay the tortillas on a lightly oiled tray. Spoon the beans onto one half of each, top with Cheddar and fold over. Press down and brush the tops with a little oil.",
+    "<strong>Bake:</strong> Bake on the top shelf until golden and crisp, 5–7 mins.",
+    "<strong>Make the salad:</strong> Toss the tomatoes with the vinegar, sugar and olive oil, season and leave to sit. Just before serving, toss in the baby leaves.",
+    "<strong>Serve:</strong> Serve the quesadillas with the salad and a dollop of mayo for dipping."
+  ],
+  "tips": [
+    "Mix a little gochujang into the mayo for a spicy dip.",
+    "Uses HelloFresh's 3-person quantities split into 2 big portions; scale servings to 3 for the original size."
+  ]
+}

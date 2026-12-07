@@ -93,6 +93,21 @@
     "search": "brownie cookies | fudgy chocolate cookies | chewy brownie cookies | chocolate cookies | baking | dessert | sweets | cookies | semi-sweet chocolate | all-purpose flour | cocoa powder | espresso powder | baking powder | salt | unsalted butter | light brown sugar | granulated sugar | eggs | pure vanilla extract | semi-sweet chocolate chips"
   },
   {
+    "slug": "bulgogi-tofu-roasted-bok-choy",
+    "title": "Bulgogi Tofu with Roasted Bok Choy & Rice",
+    "image": "images/bulgogi-tofu-roasted-bok-choy.jpg",
+    "time": "25 min",
+    "tags": [
+      "High Protein",
+      "Dairy-free",
+      "To try"
+    ],
+    "description": "Cornflour-crisped tofu tossed in a sticky bulgogi sauce with sesame seeds and spring onion, served with lime-zested rice and roasted bok choy. Based on a HelloFresh recipe.",
+    "style": "Quick Korean-style crispy tofu in sweet-savoury bulgogi sauce with sesame, roasted bok choy and lime rice",
+    "protein": "34 g",
+    "search": "bulgogi tofu | korean tofu | bok choy | pak choi | sesame tofu | hellofresh | dinner | bowl | plant-based | korean | firm tofu | cornflour | bok choy (pak choi) | cooked basmati rice | spring onions | lime | sesame seeds | oil | salt and pepper | soy sauce | brown sugar | apple or pear juice | garlic | fresh ginger | sesame oil"
+  },
+  {
     "slug": "bun-chay-lemongrass-tofu-noodle-bowl",
     "title": "Bún Chay – Lemongrass Tofu Noodle Bowl",
     "image": "images/bun-chay-lemongrass-tofu-noodle-bowl.jpg",
@@ -140,6 +155,23 @@
     "style": "Cold, crunchy summer salad with squeaky charred halloumi, crispy oregano chickpeas, and a lemony yogurt-tahini dressing — no oven, one pan",
     "protein": "45 g",
     "search": "halloumi salad | crispy chickpeas | high protein vegetarian | no oven summer salad | greek inspired salad | lunch | salad | quick dinner | chickpeas | olive oil | dried oregano | smoked paprika | salt & black pepper | halloumi | lemon | greek yogurt | tahini | lemon juice | garlic | fresh dill or mint | cold water | salt | cucumber | cherry tomatoes | red onion | kalamata olives | fresh parsley, dill or mint | pumpkin or sunflower seeds | warm pita or flatbread | chilli flakes | extra lemon wedges"
+  },
+  {
+    "slug": "cheesy-gochujang-black-bean-quesadillas",
+    "title": "Cheesy Gochujang Black Bean Quesadillas",
+    "image": "images/cheesy-gochujang-black-bean-quesadillas.jpg",
+    "time": "25 min",
+    "tags": [
+      "High Protein",
+      "Spicy",
+      "Comfort Food",
+      "Mexican",
+      "To try"
+    ],
+    "description": "Black beans simmered in a sweet-spicy gochujang and tomato sauce, folded into tortillas with Cheddar and baked until golden, with a tangy tomato and baby leaf salad. Based on a HelloFresh recipe.",
+    "style": "Korean–Mexican mash-up: sticky gochujang black beans and melted Cheddar baked in crisp tortillas, with a quick tomato salad",
+    "protein": "47 g",
+    "search": "gochujang quesadillas | black bean quesadilla | korean mexican | cheddar | hellofresh | dinner | lunch | korean | mexican | garlic | black beans (400 g) | tomato purée | gochujang paste | honey | vegetable stock paste | water | mature cheddar | small tortillas | tomatoes | cider vinegar | sugar | olive oil | baby leaf salad | mayonnaise | oil | salt and pepper"
   },
   {
     "slug": "chili-pan-mee-mushrooms-eggplant",
@@ -269,6 +301,22 @@
     "style": "Curry-spiced baked tofu tossed in a creamy, fiery bang bang sauce with crispy chilli oil, served over rice",
     "protein": "24 g",
     "search": "bang bang tofu | creamy chili tofu | crispy baked tofu | crispy chilli oil | vegan bang bang sauce | air fryer tofu | dinner | plant-based | bowl | firm tofu | curry powder | cornstarch | soy sauce | vegan skyr alternative | vegan mayonnaise | sriracha | salt | garlic powder | soy milk | cooked rice | black sesame seeds | chives"
+  },
+  {
+    "slug": "creamy-gochujang-cannellini-beans",
+    "title": "Creamy Gochujang Cannellini Beans with Tenderstem & Crispy Onions",
+    "image": "images/creamy-gochujang-cannellini-beans.jpg",
+    "time": "25 min",
+    "tags": [
+      "High Protein",
+      "Spicy",
+      "Comfort Food",
+      "To try"
+    ],
+    "description": "Cannellini beans and Tenderstem broccoli in a creamy gochujang and crème fraîche sauce with spinach, finished with butter and hard cheese, served over jasmine rice with crispy onions. Based on a HelloFresh recipe.",
+    "style": "Rich, creamy, spicy gochujang bean stew with Tenderstem and spinach over jasmine rice, finished with cheese and crispy onions",
+    "protein": "36 g",
+    "search": "gochujang beans | creamy beans | cannellini beans | tenderstem | crispy onions | hellofresh | dinner | bowl | korean | jasmine rice | garlic | tenderstem broccoli | cannellini beans (400 g) | tomato purée | gochujang paste | crème fraîche | vegetable stock paste | sugar | water | baby spinach | butter | hard italian-style cheese | crispy fried onions | oil | salt and pepper"
   },
   {
     "slug": "creamy-gochujang-pasta-indian-twist",
@@ -428,6 +476,22 @@
     "search": "gigantes plaki | greek giant beans | baked butter beans | ladera | greek vegan main | main | side | plant-based | dried gigantes beans | salt | bay leaf | good olive oil | onions | carrot | celery | garlic | chopped tomatoes | tomato purée | sweet paprika | dried oregano | sugar | salt & black pepper | chard or spinach | fresh dill | flat-leaf parsley | fresh mint | olive oil | lemon | feta | crusty bread"
   },
   {
+    "slug": "green-thai-curry-crispy-tofu",
+    "title": "Green Thai Curry with Crispy Tofu, Pak Choi & Baby Corn",
+    "image": "images/green-thai-curry-crispy-tofu.jpg",
+    "time": "35 min",
+    "tags": [
+      "High Protein",
+      "Dairy-free",
+      "Comfort Food",
+      "To try"
+    ],
+    "description": "Crispy flour-dusted tofu stirred into a coconut green curry with pak choi, baby corn and mangetout, served over lime-zested jasmine rice with crushed peanuts. Based on a HelloFresh recipe.",
+    "style": "Fragrant coconut green curry loaded with crunchy veg and crispy spiced tofu over jasmine rice, finished with peanuts and lime",
+    "protein": "57 g",
+    "search": "green thai curry | thai green curry tofu | crispy tofu | coconut curry | pak choi | baby corn | mangetout | hellofresh | dinner | curry | plant-based | thai | jasmine rice | water | firm tofu | plain flour | salt | thai-style spice mix | garlic | thai green curry paste | coconut milk | vegetable stock paste | sugar | lime | salted peanuts | oil | salt and pepper"
+  },
+  {
     "slug": "harissa-halloumi-sweet-potato-kale-salad",
     "title": "Harissa Halloumi, Sweet Potato & Kale Salad",
     "image": "images/harissa-halloumi-sweet-potato-kale-salad.jpg",
@@ -475,6 +539,22 @@
     "style": "Hearty, nourishing salad packed with plant-based protein and fibre.",
     "protein": "31 g",
     "search": "vegan protein salad | tempeh salad | high protein vegan | main | salad | plant-based | tempeh | balsamic vinegar | soy sauce or tamari | maple syrup | garlic powder | salt & black pepper | firm or extra-firm tofu | soy sauce | broccoli | arugula, spinach, or mixed greens | cucumber | avocado | chickpeas | hemp seeds | tahini or dressing of choice | fresh lemon"
+  },
+  {
+    "slug": "indo-chinese-chilli-tofu",
+    "title": "Indo-Chinese Chilli Tofu with Stir-Fried Peppers & Rice",
+    "image": "images/indo-chinese-chilli-tofu.jpg",
+    "time": "30 min",
+    "tags": [
+      "High Protein",
+      "Spicy",
+      "Dairy-free",
+      "To try"
+    ],
+    "description": "Cornflour-crisped tofu with charred pepper and onion in a sticky soy, honey, sriracha and ketchup sauce, served on basmati rice with crushed peanuts. Based on a HelloFresh recipe.",
+    "style": "Crispy five-spice tofu and charred peppers tossed in a sticky, sweet-hot ketchup, soy and sriracha sauce over basmati",
+    "protein": "46 g",
+    "search": "chilli tofu | indo chinese | five spice tofu | sticky tofu | sriracha | hellofresh | dinner | stir-fry | plant-based | indo-chinese | basmati rice | water | firm tofu | cornflour | chinese five spice | oil | bell peppers | onion | garlic | salted peanuts | soy sauce | honey | tomato ketchup"
   },
   {
     "slug": "kale-caesar-pasta-salad",
@@ -537,6 +617,22 @@
     "style": "Creamy, tangy tahini dressing with lemon, garlic, and a touch of maple.",
     "protein": "",
     "search": "lemon tahini dressing | tahini sauce | vegan salad dressing | sauce | dressing | plant-based | smooth tahini | water | fresh lemon juice | extra-virgin olive oil | maple syrup | toasted sesame oil | garlic | sea salt"
+  },
+  {
+    "slug": "mango-chutney-glazed-tofu-pilaf",
+    "title": "Mango Chutney Glazed Tofu with Pilaf Rice & Tomato Salsa",
+    "image": "images/mango-chutney-glazed-tofu-pilaf.jpg",
+    "time": "30 min",
+    "tags": [
+      "Vegan",
+      "High Protein",
+      "Dairy-free",
+      "To try"
+    ],
+    "description": "Smoked tofu fried until crisp and glazed with mango chutney, served on a one-pot rogan josh pilaf with peas and a lemony tomato salsa. Based on a HelloFresh recipe.",
+    "style": "Crispy smoked tofu glazed in mango chutney over a curry-spiced pea pilaf with a fresh lemony tomato salsa",
+    "protein": "44 g",
+    "search": "mango chutney tofu | smoked tofu | pilaf | rogan josh | tomato salsa | hellofresh | dinner | curry | plant-based | indian | shallots | garlic | rogan josh curry paste | basmati rice | boiling water | vegetable stock paste | peas | mango chutney | tomatoes | lemon | olive oil | oil | salt and pepper"
   },
   {
     "slug": "vegetarian-mapo-tofu-tempeh",
@@ -756,6 +852,23 @@
     "search": "smashed cucumber salad | cold silken tofu | liangban tofu | chilli oil salad | no cook summer recipe | lunch | salad | side | cucumbers | salt | silken tofu | soy sauce or tamari | chinkiang black vinegar | neutral oil | gochugaru or chilli flakes | sesame seeds | garlic | toasted sesame oil | sugar | sichuan pepper | roasted peanuts | spring onions | coriander | mint leaves | edamame | cold rice noodles or soba"
   },
   {
+    "slug": "soy-chilli-ginger-tofu-sushi-rice",
+    "title": "Soy, Chilli & Ginger Tofu with Sushi Rice & Roasted Tenderstem",
+    "image": "images/soy-chilli-ginger-tofu-sushi-rice.jpg",
+    "time": "30 min",
+    "tags": [
+      "Vegan",
+      "High Protein",
+      "Dairy-free",
+      "Spicy",
+      "To try"
+    ],
+    "description": "Crispy tofu glazed in soy, chilli and ginger with roasted Tenderstem broccoli and radishes, served on vinegar-seasoned sushi rice with peanuts and lime. Based on a HelloFresh recipe.",
+    "style": "Crispy five-spice tofu in a soy, chilli and ginger glaze with seasoned sushi rice, roasted Tenderstem and radishes",
+    "protein": "46 g",
+    "search": "soy ginger tofu | chilli tofu | sushi rice | tenderstem | roasted radishes | hellofresh | dinner | bowl | plant-based | japanese | boiling water | rice vinegar | firm tofu | chinese five spice | tenderstem broccoli | radishes | lime | salted peanuts | chilli flakes | oil | salt and pepper | soy sauce | fresh ginger | garlic | sugar | water"
+  },
+  {
     "slug": "spiced-chickpea-orecchiette",
     "title": "Spiced Chickpea Orecchiette",
     "image": "images/spiced-chickpea-orecchiette.jpg",
@@ -769,6 +882,21 @@
     "style": "Glossy, flavour-layered pasta with spiced chickpeas and fresh herbs",
     "protein": "",
     "search": "chickpea pasta | orecchiette | spiced chickpeas | vegan pasta | glossy pasta | dinner | pasta | weeknight | orecchiette pasta | olive oil | red onion | garlic | chickpeas | smoked paprika | ground cumin | fennel seeds | ground cinnamon | chilli flakes | cherry tomatoes | spinach or rocket | capers or olives | white miso or nutritional yeast | salt & black pepper | lemon | fresh parsley | fresh basil | chilli oil | vegan parmesan or grated cheese | toasted breadcrumbs or pangrattato | extra lemon wedges"
+  },
+  {
+    "slug": "spicy-nduja-chickpea-couscous-salad",
+    "title": "Spicy Roasted Veg, Chickpea & Couscous Salad with 'Nduja Yoghurt",
+    "image": "images/spicy-nduja-chickpea-couscous-salad.jpg",
+    "time": "30 min",
+    "tags": [
+      "High Protein",
+      "Spicy",
+      "To try"
+    ],
+    "description": "Roasted courgette, tomatoes, red onion and chickpeas tossed with spicy vegan 'nduja couscous, lemon dressing and mint, then drizzled with 'nduja yoghurt. Based on a HelloFresh recipe.",
+    "style": "Warm, hearty salad of roasted courgette, tomatoes, red onion and crispy chickpeas with fiery 'nduja couscous, mint and spicy yoghurt",
+    "protein": "44 g",
+    "search": "nduja couscous | chickpea salad | roasted veg couscous | vegan nduja | spicy yoghurt | hellofresh | dinner | lunch | salad | mediterranean | courgettes | baby plum tomatoes | red onions | chickpeas (400 g) | dried mixed herbs | garlic | vegan 'nduja | couscous | vegetable stock paste | boiling water | lemons | sugar | olive oil | greek-style yoghurt | mint | oil | salt and pepper"
   },
   {
     "slug": "sticky-sambal-tempeh-tempe-orek",

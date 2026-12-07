@@ -1,0 +1,71 @@
+{
+  "slug": "creamy-gochujang-cannellini-beans",
+  "title": "Creamy Gochujang Cannellini Beans with Tenderstem & Crispy Onions",
+  "image": "images/creamy-gochujang-cannellini-beans.jpg",
+  "time": "25 min",
+  "servings": 2,
+  "style": "Rich, creamy, spicy gochujang bean stew with Tenderstem and spinach over jasmine rice, finished with cheese and crispy onions",
+  "tags": [
+    "High Protein",
+    "Spicy",
+    "Comfort Food",
+    "To try"
+  ],
+  "categories": [
+    "Dinner",
+    "Bowl",
+    "Korean"
+  ],
+  "keywords": [
+    "gochujang beans",
+    "creamy beans",
+    "cannellini beans",
+    "tenderstem",
+    "crispy onions",
+    "hellofresh"
+  ],
+  "description": "Cannellini beans and Tenderstem broccoli in a creamy gochujang and crème fraîche sauce with spinach, finished with butter and hard cheese, served over jasmine rice with crispy onions. Based on a HelloFresh recipe.",
+  "nutrition": {
+    "calories": "1144 kcal",
+    "protein": "36 g",
+    "carbohydrates": "147 g",
+    "fat": "42 g"
+  },
+  "ingredients": {
+    "sections": [
+      {
+        "title": null,
+        "items": [
+          { "qty": "225", "unit": "g", "item": "jasmine rice" },
+          { "qty": "3", "unit": "cloves", "item": "garlic", "note": "grated" },
+          { "qty": "150", "unit": "g", "item": "Tenderstem broccoli", "note": "cut into thirds" },
+          { "qty": "2", "unit": "tins", "item": "cannellini beans (400 g)", "note": "drained and rinsed" },
+          { "qty": "45", "unit": "g", "item": "tomato purée" },
+          { "qty": "80", "unit": "g", "item": "gochujang paste" },
+          { "qty": "150", "unit": "g", "item": "crème fraîche", "note": "or Greek yoghurt, stirred in off the heat at the end so it doesn't split" },
+          { "qty": "15", "unit": "g", "item": "vegetable stock paste" },
+          { "qty": "1", "unit": "tsp", "item": "sugar" },
+          { "qty": "150", "unit": "ml", "item": "water" },
+          { "qty": "100", "unit": "g", "item": "baby spinach" },
+          { "qty": "30", "unit": "g", "item": "butter" },
+          { "qty": "40", "unit": "g", "item": "hard Italian-style cheese", "note": "grated" },
+          { "qty": "15", "unit": "g", "item": "crispy fried onions" },
+          { "qty": "", "unit": "", "item": "oil" },
+          { "qty": "", "unit": "", "item": "salt and pepper", "note": "to taste" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Cook the rice:</strong> Boil the rice in a large pan of salted water until tender, 12–13 mins. Drain, return to the pan and cover.",
+    "<strong>Cook the broccoli:</strong> Stir-fry the Tenderstem in a drizzle of oil on medium-high heat for 2–3 mins. Add a splash of water, cover and cook until tender, 4–6 mins. Season, then add the garlic and tomato purée for 1 min.",
+    "<strong>Make the sauce:</strong> Add the beans, gochujang, crème fraîche, stock paste, sugar and 150 ml water. Bring to the boil, then simmer until slightly thick, 3–4 mins.",
+    "<strong>Add the greens:</strong> Stir in the spinach a handful at a time until wilted, 1–2 mins. Take off the heat and stir in the butter and cheese until melted.",
+    "<strong>Serve:</strong> Spoon the rice into bowls, top with the gochujang beans and scatter over the crispy onions."
+  ],
+  "tips": [
+    "Leave out the sugar if your gochujang is already sweet.",
+    "For extra protein, use 3 tins of beans or add crispy tofu on top.",
+    "Uses HelloFresh's 3-person quantities split into 2 big portions; scale servings to 3 for the original size."
+  ]
+}

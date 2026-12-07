@@ -1,0 +1,86 @@
+{
+  "slug": "mango-chutney-glazed-tofu-pilaf",
+  "title": "Mango Chutney Glazed Tofu with Pilaf Rice & Tomato Salsa",
+  "image": "images/mango-chutney-glazed-tofu-pilaf.jpg",
+  "time": "30 min",
+  "servings": 2,
+  "style": "Crispy smoked tofu glazed in mango chutney over a curry-spiced pea pilaf with a fresh lemony tomato salsa",
+  "tags": [
+    "Vegan",
+    "High Protein",
+    "Dairy-free",
+    "To try"
+  ],
+  "categories": [
+    "Dinner",
+    "Curry",
+    "Plant-based",
+    "Indian"
+  ],
+  "keywords": [
+    "mango chutney tofu",
+    "smoked tofu",
+    "pilaf",
+    "rogan josh",
+    "tomato salsa",
+    "hellofresh"
+  ],
+  "description": "Smoked tofu fried until crisp and glazed with mango chutney, served on a one-pot rogan josh pilaf with peas and a lemony tomato salsa. Based on a HelloFresh recipe.",
+  "nutrition": {
+    "calories": "1048 kcal",
+    "protein": "44 g",
+    "carbohydrates": "151 g",
+    "fat": "29 g"
+  },
+  "ingredients": {
+    "sections": [
+      {
+        "title": "Pilaf",
+        "items": [
+          { "qty": "2", "unit": "", "item": "shallots", "note": "thinly sliced" },
+          { "qty": "2", "unit": "cloves", "item": "garlic", "note": "grated" },
+          { "qty": "75", "unit": "g", "item": "rogan josh curry paste" },
+          { "qty": "225", "unit": "g", "item": "basmati rice" },
+          { "qty": "450", "unit": "ml", "item": "boiling water", "note": "for the rice" },
+          { "qty": "15", "unit": "g", "item": "vegetable stock paste" },
+          { "qty": "180", "unit": "g", "item": "peas", "note": "frozen is fine" }
+        ]
+      },
+      {
+        "title": "Tofu",
+        "items": [
+          { "qty": "360", "unit": "g", "item": "smoked tofu", "note": "drained, cut into 2 cm cubes and patted dry" },
+          { "qty": "120", "unit": "g", "item": "mango chutney" }
+        ]
+      },
+      {
+        "title": "Tomato Salsa",
+        "items": [
+          { "qty": "3", "unit": "", "item": "tomatoes", "note": "cut into small pieces" },
+          { "qty": "1", "unit": "", "item": "lemon" },
+          { "qty": "1.5", "unit": "tbsp", "item": "olive oil" }
+        ]
+      },
+      {
+        "title": null,
+        "items": [
+          { "qty": "", "unit": "", "item": "oil" },
+          { "qty": "", "unit": "", "item": "salt and pepper", "note": "to taste" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Start the pilaf:</strong> Fry the shallot in a drizzle of oil in a deep lidded pan on medium heat until soft, 3–4 mins. Stir in the garlic and curry paste for 1 min.",
+    "<strong>Cook the rice:</strong> Stir in the rice to coat, 1 min. Add 450 ml boiling water and the stock paste, bring to the boil, cover and cook on medium for 10 mins. Take off the heat and leave covered for 10 mins.",
+    "<strong>Make the salsa:</strong> Put the tomatoes in a bowl with a squeeze of lemon, a pinch of salt and the olive oil.",
+    "<strong>Glaze the tofu:</strong> Fry the tofu in a drizzle of oil in a large pan on high heat, turning often, until crisp, 8–10 mins. Season, take off the heat, let it cool for a minute, then stir through the mango chutney.",
+    "<strong>Finish the pilaf:</strong> Fluff the rice and stir in the salsa and peas. Season with salt, pepper and lemon, cover and leave for 2 mins to warm the peas.",
+    "<strong>Serve:</strong> Pile the pilaf into bowls, top with the glazed tofu and spoon over any chutney left in the pan."
+  ],
+  "tips": [
+    "Take the pan off the heat before adding the chutney so the sugar doesn't burn.",
+    "Check that your curry paste is vegan; most rogan josh pastes are.",
+    "Uses HelloFresh's 3-person quantities split into 2 big portions; scale servings to 3 for the original size."
+  ]
+}

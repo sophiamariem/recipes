@@ -1,0 +1,77 @@
+{
+  "slug": "bulgogi-tofu-roasted-bok-choy",
+  "title": "Bulgogi Tofu with Roasted Bok Choy & Rice",
+  "image": "images/bulgogi-tofu-roasted-bok-choy.jpg",
+  "time": "25 min",
+  "servings": 2,
+  "style": "Quick Korean-style crispy tofu in sweet-savoury bulgogi sauce with sesame, roasted bok choy and lime rice",
+  "tags": [
+    "High Protein",
+    "Dairy-free",
+    "To try"
+  ],
+  "categories": [
+    "Dinner",
+    "Bowl",
+    "Plant-based",
+    "Korean"
+  ],
+  "keywords": [
+    "bulgogi tofu",
+    "korean tofu",
+    "bok choy",
+    "pak choi",
+    "sesame tofu",
+    "hellofresh"
+  ],
+  "description": "Cornflour-crisped tofu tossed in a sticky bulgogi sauce with sesame seeds and spring onion, served with lime-zested rice and roasted bok choy. Based on a HelloFresh recipe.",
+  "nutrition": {
+    "calories": "776 kcal",
+    "protein": "34 g",
+    "carbohydrates": "102 g",
+    "fat": "26 g"
+  },
+  "ingredients": {
+    "sections": [
+      {
+        "title": null,
+        "items": [
+          { "qty": "420", "unit": "g", "item": "firm tofu", "note": "cut into 2 cm cubes and patted dry" },
+          { "qty": "20", "unit": "g", "item": "cornflour" },
+          { "qty": "2", "unit": "", "item": "bok choy (pak choi)", "note": "quartered lengthways, leaves separated" },
+          { "qty": "500", "unit": "g", "item": "cooked basmati rice", "note": "2 pouches, or 200 g dry rice" },
+          { "qty": "2", "unit": "", "item": "spring onions", "note": "finely sliced" },
+          { "qty": "1", "unit": "", "item": "lime", "note": "zested and quartered" },
+          { "qty": "15", "unit": "g", "item": "sesame seeds" },
+          { "qty": "", "unit": "", "item": "oil" },
+          { "qty": "", "unit": "", "item": "salt and pepper", "note": "to taste" }
+        ]
+      },
+      {
+        "title": "Bulgogi Sauce (or 150 g shop-bought)",
+        "items": [
+          { "qty": "4", "unit": "tbsp", "item": "soy sauce" },
+          { "qty": "2", "unit": "tbsp", "item": "brown sugar" },
+          { "qty": "3", "unit": "tbsp", "item": "apple or pear juice" },
+          { "qty": "2", "unit": "cloves", "item": "garlic", "note": "grated" },
+          { "qty": "1", "unit": "tsp", "item": "fresh ginger", "note": "grated" },
+          { "qty": "1", "unit": "tbsp", "item": "sesame oil" },
+          { "qty": "1", "unit": "tsp", "item": "cornflour", "note": "mixed with 2 tbsp water" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Roast the bok choy:</strong> Heat the oven to 200°C. Spread the bok choy leaves on a tray with a drizzle of oil, salt and pepper and roast on the top shelf until tender and slightly charred, 10–12 mins, turning halfway.",
+    "<strong>Coat the tofu:</strong> Season the cornflour on a plate with salt and pepper and toss the tofu cubes in it.",
+    "<strong>Fry the tofu:</strong> Fry the tofu in a glug of oil in a large pan on high heat, turning occasionally, until golden all over, 6–8 mins. Tip into a bowl and keep the pan. Heat the rice now.",
+    "<strong>Make the sauce:</strong> Soften half the spring onion in the same pan for 1 min. Add the bulgogi sauce, bring to the boil and let it bubble until slightly thick, 1–2 mins.",
+    "<strong>Toss:</strong> Stir the tofu, sesame seeds and a squeeze of lime into the sauce.",
+    "<strong>Serve:</strong> Mix the lime zest and remaining spring onion into the rice. Top with the tofu and serve the bok choy and lime wedges on the side."
+  ],
+  "tips": [
+    "Shop-bought bulgogi sauce often contains honey; the homemade sauce is vegan.",
+    "For more protein, add a handful of edamame to the sauce with the tofu.",
+    "Uses HelloFresh's 3-person quantities split into 2 big portions; scale servings to 3 for the original size."
+  ]
+}

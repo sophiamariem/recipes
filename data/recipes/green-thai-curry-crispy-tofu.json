@@ -1,0 +1,78 @@
+{
+  "slug": "green-thai-curry-crispy-tofu",
+  "title": "Green Thai Curry with Crispy Tofu, Pak Choi & Baby Corn",
+  "image": "images/green-thai-curry-crispy-tofu.jpg",
+  "time": "35 min",
+  "servings": 2,
+  "style": "Fragrant coconut green curry loaded with crunchy veg and crispy spiced tofu over jasmine rice, finished with peanuts and lime",
+  "tags": [
+    "High Protein",
+    "Dairy-free",
+    "Comfort Food",
+    "To try"
+  ],
+  "categories": [
+    "Dinner",
+    "Curry",
+    "Plant-based",
+    "Thai"
+  ],
+  "keywords": [
+    "green thai curry",
+    "thai green curry tofu",
+    "crispy tofu",
+    "coconut curry",
+    "pak choi",
+    "baby corn",
+    "mangetout",
+    "hellofresh"
+  ],
+  "description": "Crispy flour-dusted tofu stirred into a coconut green curry with pak choi, baby corn and mangetout, served over lime-zested jasmine rice with crushed peanuts. Based on a HelloFresh recipe.",
+  "nutrition": {
+    "calories": "1180 kcal",
+    "protein": "57 g",
+    "carbohydrates": "116 g",
+    "fat": "54 g"
+  },
+  "ingredients": {
+    "sections": [
+      {
+        "title": null,
+        "items": [
+          { "qty": "225", "unit": "g", "item": "jasmine rice" },
+          { "qty": "450", "unit": "ml", "item": "water", "note": "for the rice" },
+          { "qty": "420", "unit": "g", "item": "firm tofu", "note": "drained, cut into 2 cm cubes and patted dry" },
+          { "qty": "1.5", "unit": "tbsp", "item": "plain flour" },
+          { "qty": "1", "unit": "tsp", "item": "salt", "note": "for the tofu" },
+          { "qty": "2", "unit": "tsp", "item": "Thai-style spice mix", "note": "or 1 tsp ground coriander + ½ tsp ground ginger + ½ tsp chilli flakes" },
+          { "qty": "2", "unit": "cloves", "item": "garlic", "note": "grated" },
+          { "qty": "68", "unit": "g", "item": "Thai green curry paste", "note": "check it's vegetarian" },
+          { "qty": "250", "unit": "ml", "item": "coconut milk" },
+          { "qty": "15", "unit": "g", "item": "vegetable stock paste" },
+          { "qty": "1", "unit": "tsp", "item": "sugar" },
+          { "qty": "150", "unit": "ml", "item": "water", "note": "for the sauce" },
+          { "qty": "1.5", "unit": "", "item": "pak choi", "note": "trimmed and thinly sliced" },
+          { "qty": "90", "unit": "g", "item": "baby corn", "note": "halved lengthways" },
+          { "qty": "160", "unit": "g", "item": "mangetout" },
+          { "qty": "1", "unit": "", "item": "lime", "note": "zested, cut into wedges" },
+          { "qty": "40", "unit": "g", "item": "salted peanuts", "note": "crushed" },
+          { "qty": "", "unit": "", "item": "oil", "note": "for frying" },
+          { "qty": "", "unit": "", "item": "salt and pepper", "note": "to taste" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Cook the rice:</strong> Put the rice, 450 ml water and ¼ tsp salt in a pan with a tight lid. Bring to the boil, cover, turn down to medium and cook for 10 mins. Take off the heat and leave covered for another 10 mins to steam.",
+    "<strong>Prep:</strong> Grate the garlic. Zest the lime and cut it into wedges. Slice the pak choi, halve the baby corn and crush the peanuts.",
+    "<strong>Crisp the tofu:</strong> Toss the tofu cubes with the spice mix, flour and 1 tsp salt. Fry in a drizzle of oil in a large pan on high heat, turning often, until golden and crisp, 8–10 mins. Set aside on kitchen paper.",
+    "<strong>Make the curry:</strong> Add a little more oil to the pan on medium heat. Fry the garlic and curry paste until fragrant, 1–2 mins. Stir in the coconut milk, stock paste, sugar and 150 ml water and bring to the boil. Add the baby corn, mangetout and pak choi and simmer until just tender, 2–3 mins.",
+    "<strong>Finish:</strong> Stir the tofu through the curry with a squeeze of lime and take off the heat. Fluff the rice and stir in the lime zest. Season to taste.",
+    "<strong>Serve:</strong> Spoon the rice into bowls, top with the curry and scatter over the peanuts. Serve with the remaining lime wedges."
+  ],
+  "tips": [
+    "Add the tofu at the very end so it stays crispy.",
+    "Most supermarket green curry pastes contain shrimp; look for a vegetarian or vegan one.",
+    "Uses HelloFresh's 3-person quantities split into 2 big portions; scale servings to 3 for the original size."
+  ]
+}
