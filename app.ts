@@ -26,6 +26,12 @@ function attachImageFallback(img: HTMLImageElement | null) {
   if (img.complete && img.naturalWidth === 0) applyFallback();
 }
 
+/** Optional per-recipe focal point for cropped banners, e.g. "center 75%". */
+function imagePositionStyle(r: { imagePosition?: string }): string {
+  const pos = (r.imagePosition || '').trim();
+  return /^[a-z0-9%.\s-]+$/i.test(pos) ? ` style="object-position: ${pos}"` : '';
+}
+
 function escapeHtml(s: string | number | boolean | null | undefined): string {
   return String(s).replace(/[&<>"']/g, m => (
     ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' } as Record<string, string>)[m] || m
@@ -349,7 +355,7 @@ function initHome(){
       card.style.setProperty('--delay', `${i * 60}ms`);
       card.innerHTML = `
         <div class="card-star"><button class="star-btn" title="Star" aria-label="Star recipe" data-starred="${isFav(r.slug)}">${isFav(r.slug) ? '★' : '☆'}</button></div>
-        <img class="card-img" src="${r.image}" alt="${escapeHtml(r.title)}">
+        <img class="card-img" src="${r.image}" alt="${escapeHtml(r.title)}"${imagePositionStyle(r)}>
         <div class="card-body">
           <h2 class="card-title">${escapeHtml(r.title)}</h2>
           <div class="card-meta">
@@ -412,7 +418,7 @@ function renderRecipe(root: HTMLElement, r: Recipe){
     <article class="recipe">
       <header class="recipe-header">
         <h1>${escapeHtml(r.title)}</h1>
-        <img class="recipe-hero" src="${r.image}" alt="${escapeHtml(r.title)}">
+        <img class="recipe-hero" src="${r.image}" alt="${escapeHtml(r.title)}"${imagePositionStyle(r)}>
         <div class="meta-row">
           ${r.servings ? `<span>Serves: ${r.servings}</span>` : ''}
           ${r.time ? `<span>Time: ${r.time}</span>` : ''}

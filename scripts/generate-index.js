@@ -182,6 +182,7 @@ function loadRecipes() {
             slug,
             title: data.title || slug,
             image: data.image || '',
+            ...(data.imagePosition ? { imagePosition: data.imagePosition } : {}),
             time: data.time || '',
             tags: Array.isArray(data.tags) ? data.tags : [],
             description: data.description || '',

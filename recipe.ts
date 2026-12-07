@@ -25,6 +25,8 @@ export interface Recipe {
   slug: string;
   title: string;
   image: string;
+  /** CSS object-position for the cropped card/hero image, e.g. "center 75%". */
+  imagePosition?: string;
   time?: string;
   servings?: number;
   style?: string;
