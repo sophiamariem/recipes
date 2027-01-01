@@ -29,6 +29,22 @@
     "search": "quesadillas | collard greens | pinto beans | vegan quesadilla | mexican-style | lunch | dinner | beans | olive oil | sea salt | garlic | red pepper flakes | black pepper | apple cider vinegar or lemon juice | tortillas | shredded cheese | avocado oil or vegetable oil | salsa | guacamole | sour cream or cashew cream"
   },
   {
+    "slug": "black-bean-black-sesame-hair-drink",
+    "title": "Black Bean & Black Sesame Hair Drink",
+    "image": "images/black-bean-black-sesame-hair-drink.jpg",
+    "time": "60–90 min cook + blending",
+    "tags": [
+      "Vegan",
+      "Dairy-free",
+      "Gluten-free",
+      "High Protein"
+    ],
+    "description": "A Chinese-style blended drink of simmered black beans, roasted black sesame and dates, rooted in the food-medicine idea that black foods nourish the kidneys and hair. Yields about 3 daily servings (250 ml each), kept for up to 3 days in the fridge.",
+    "style": "A smooth, nourishing blended drink of simmered black beans, roasted black sesame and dates, with an optional splash of soy milk for extra creaminess.",
+    "protein": "",
+    "search": "black bean drink | black sesame drink | hei dou hei zhi ma | sua dau den me den | hair health drink | blended bean drink | drink | breakfast | plant-based | dried black beans | roasted black sesame seeds | dates | water | soy milk"
+  },
+  {
     "slug": "black-bean-lentil-chilli-crispy-corn",
     "title": "Black Bean & Lentil Chilli with Crispy Corn",
     "image": "images/black-bean-lentil-chilli.jpg",

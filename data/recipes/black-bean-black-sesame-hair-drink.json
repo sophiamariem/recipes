@@ -1,0 +1,56 @@
+{
+  "slug": "black-bean-black-sesame-hair-drink",
+  "title": "Black Bean & Black Sesame Hair Drink",
+  "image": "images/black-bean-black-sesame-hair-drink.jpg",
+  "time": "60–90 min cook + blending",
+  "servings": 3,
+  "style": "A smooth, nourishing blended drink of simmered black beans, roasted black sesame and dates, with an optional splash of soy milk for extra creaminess.",
+  "tags": [
+    "Vegan",
+    "Dairy-free",
+    "Gluten-free",
+    "High Protein"
+  ],
+  "categories": [
+    "Drink",
+    "Breakfast",
+    "Plant-based"
+  ],
+  "keywords": [
+    "black bean drink",
+    "black sesame drink",
+    "hei dou hei zhi ma",
+    "sua dau den me den",
+    "hair health drink",
+    "blended bean drink"
+  ],
+  "description": "A Chinese-style blended drink of simmered black beans, roasted black sesame and dates, rooted in the food-medicine idea that black foods nourish the kidneys and hair. Yields about 3 daily servings (250 ml each), kept for up to 3 days in the fridge.",
+  "ingredients": {
+    "sections": [
+      {
+        "title": null,
+        "items": [
+          { "qty": "190", "unit": "g", "item": "dried black beans", "note": "already soaked overnight" },
+          { "qty": "40", "unit": "g", "item": "roasted black sesame seeds", "note": "about 4 tbsp" },
+          { "qty": "3", "unit": "", "item": "dates", "note": "pitted" },
+          { "qty": "", "unit": "", "item": "water", "note": "for cooking and blending" },
+          { "qty": "", "unit": "", "item": "soy milk", "note": "optional, for extra creaminess" }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "<strong>Cook the beans:</strong> Drain and rinse the soaked beans, then put them in a large pot and cover with fresh water about 5 cm above the beans. Bring to a boil, reduce the heat and simmer for 60–90 minutes until completely soft — a bean should squash easily between your fingers or with a spoon. Keep the cooking water.",
+    "<strong>Blend batch 1:</strong> Add half the cooked beans, 2 tbsp of the roasted black sesame, 1–2 dates and 300 ml of the bean cooking water to the blender (710 ml Ninja holds this comfortably). Blend until smooth and pour into a large jug.",
+    "<strong>Blend batch 2:</strong> Add the remaining beans, the remaining 2 tbsp sesame, the remaining dates and another 300 ml cooking water. Blend until smooth and pour into the same jug.",
+    "<strong>Mix and adjust:</strong> Stir the two batches together. Thin with a little extra water if too thick, taste, and add a splash of soy milk if you want it creamier.",
+    "<strong>Store:</strong> Pour into a clean, sealed bottle or container and refrigerate promptly. Keeps for up to 3 days — shake before drinking, and warm each serving if you prefer it hot.",
+    "<strong>Drink:</strong> Have one cup (250 ml) a day, morning or afternoon."
+  ],
+  "tips": [
+    "Don't throw out the bean cooking water — it carries flavour and colour and is what you blend with.",
+    "If the drink tastes flat, add another date or a tiny pinch of salt before blending the second batch.",
+    "Lightly re-toast the sesame seeds in a dry pan for 1–2 minutes before measuring for a stronger nutty flavour.",
+    "Nutritious with protein, minerals and healthy fats, but not scientifically proven to prevent grey hair or restore pigment."
+  ]
+}
